@@ -1,0 +1,88 @@
+body {
+  animation: backgroundChange 15s infinite alternate;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  width: 100vw;
+  overflow: hidden;
+}
+
+@keyframes backgroundChange {
+  0% {
+    background-color: #ff8c00;
+  }
+  25% {
+    background-color: #ffcf0f;
+  }
+  50% {
+    background-color: #39e50e;
+  }
+  75% {
+    background-color: #15d4f2;
+  }
+  100% {
+    background-color: #1a7ebc;
+  }
+}
+
+.calculator {
+  height: 52vh;
+  width: 39vw;
+  background-color: #ff000024;
+}
+.calculator {
+  background-color: #222;
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.5);
+  width: 300px;
+}
+
+.display {
+  width: 100%;
+  height: 50px;
+  font-size: 24px;
+  text-align: right;
+  margin-bottom: 15px;
+  padding: 10px;
+  background: black;
+  color: #0f0;
+  border: none;
+  border-radius: 10px;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+button {
+  padding: 20px;
+  font-size: 18px;
+  border: none;
+  border-radius: 10px;
+  background: #444;
+  color: white;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #666;
+}
+
+.operator {
+  background: #f57c00;
+}
+
+#clear {
+  background: crimson;
+}
+
+#equal {
+  grid-column: span 4;
+  background: green;
+  color: white;
+}
